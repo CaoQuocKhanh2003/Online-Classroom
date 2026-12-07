@@ -84,6 +84,20 @@ Frontend sẽ chạy tại `http://localhost:5173`.
 | **Teacher** | `teacher@classroom.edu.vn` | `123456` |
 | **Student** | `student@classroom.edu.vn` | `123456` |
 
+## Giao diện minh họa
+
+### 1. Trang đăng nhập hệ thống
+![Trang đăng nhập](screenshots/1_login.png)
+
+### 2. Bảng điều khiển Sinh viên (Student Dashboard)
+![Bảng điều khiển Sinh viên](screenshots/2_student.png)
+
+### 3. Trang quản lý lớp & chấm điểm của Giảng viên (Teacher Course Management)
+![Quản lý lớp học và chấm điểm](screenshots/3_teacher.png)
+
+### 4. Bảng điều khiển Quản trị viên (Admin Dashboard)
+![Bảng điều khiển Quản trị viên](screenshots/4_admin.png)
+
 ## Lưu ý khi đẩy lên GitHub
 
 File `.gitignore` đã được cấu hình sẵn để loại trừ `node_modules/` và tất cả các file `.env`. Không xóa các dòng này trước khi `git push`.
