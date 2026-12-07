@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (NEVER push .env to GitHub)
+.env
+server/.env
+client/.env
+.env.local
+.env.*.local
+
+# Build outputs
+client/dist/
+client/build/
+
+# Uploaded runtime files
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Logs & OS files
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
