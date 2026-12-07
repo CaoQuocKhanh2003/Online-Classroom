@@ -62,6 +62,9 @@ export default function App() {
           />
         </Routes>
       </main>
+      <footer className="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
+        Online Classroom (MERN Stack) — Khoa CNTT, Đại học Công nghệ Đồng Nai | Lớp 037021001
+      </footer>
     </div>
   );
 }
